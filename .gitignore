@@ -1,0 +1,25 @@
+﻿# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Model/embedding download caches
+.hf_cache/
+
+# Benchmark output (download data from GitHub Releases - see DATA.md)
+dvc-data/
+artifacts/
+aion_prompts/
+
+# Editor
+.vscode/settings.json
+.cursor/
+.claude/

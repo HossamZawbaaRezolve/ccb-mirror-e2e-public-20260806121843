@@ -1,0 +1,14 @@
+# Pinned to major versions verified working on 2026-05-15.
+# Use compatible-release ranges so security patches flow in but breaking
+# major upgrades are explicit. Bump intentionally and re-test.
+txtai>=9.6,<10
+openai>=2.24,<3
+# Anthropic/Claude judge family (src/benchmark/judge.py anthropic: backend).
+anthropic>=0.80,<1
+python-dotenv>=1.0,<2
+pandas>=2.3,<3
+requests>=2.32,<3
+dvc[azure]>=3.67,<4
+# Required by src/benchmark/bootstrap_compare (paired BCa CI + sign-flip p-values).
+numpy>=2.4,<3
+scipy>=1.17,<2

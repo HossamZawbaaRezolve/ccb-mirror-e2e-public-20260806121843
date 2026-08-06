@@ -1,0 +1,24 @@
+﻿# LLM-614 super-judge model-selection slice (canonical, version-controlled).
+#
+# One run-dir per line; paths are relative to the repo root. Lines starting
+# with # are ignored. Every listed dir must contain all base-judge reports and
+# every candidate super-judge report before running super_judge_model_compare.py
+# or super_judge_swing.py --strict-panel.
+#
+# To build only what is still missing:
+#   python scripts/build_super_judge.py \
+#       --dirs-file config/super-judge-selection-slice.txt \
+#       --candidate-default --missing-only --reasoning-effort high --workers 8
+#
+# Selection rule: run-1 for eight tool-calling POOL models (2 top / 2 mid /
+# 4 small) — see scripts/model_pool.py. Override this file only for ad-hoc
+# experiments; commit changes when the canonical slice moves.
+
+dvc-data/artifacts/fashion-5-runs/Kimi-K2.5/run-1
+dvc-data/artifacts/fashion-5-runs/Qwen3.5-122B-A10B/run-1
+dvc-data/artifacts/fashion-5-runs/Rezolve-Toolcalling-L-V1/run-1
+dvc-data/artifacts/fashion-5-runs/Qwen3-32B/run-1
+dvc-data/artifacts/fashion-5-runs/Gemma4-31B/run-1
+dvc-data/artifacts/fashion-5-runs/Qwen3.5-27B/run-1
+dvc-data/artifacts/fashion-5-runs/gpt-oss-20B/run-1
+dvc-data/artifacts/fashion-5-runs/Qwen3-30B/run-1
